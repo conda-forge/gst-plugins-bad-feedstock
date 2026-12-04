@@ -16,7 +16,7 @@ source:
     - disable_d3d11_in_nvcodec.patch
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -61,7 +61,7 @@ requirements:
     - gobject-introspection
     - glib
     - if: not linux
-      then: libintl-devel <1
+      then: libintl-devel
     - openssl
     - libxml2-devel
     - libsndfile
