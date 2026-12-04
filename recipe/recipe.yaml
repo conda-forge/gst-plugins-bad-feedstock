@@ -61,7 +61,7 @@ requirements:
     - gobject-introspection
     - glib
     - if: not linux
-      then: libintl-devel <1
+      then: libintl-devel
     - openssl
     - libxml2-devel
     - libsndfile
