@@ -18,6 +18,8 @@ glib:
 - '2'
 libiconv:
 - '1'
+libintl_devel:
+- '0.22'
 liblzma_devel:
 - '5'
 libsndfile:
